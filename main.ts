@@ -3,7 +3,8 @@
 // early sniping and tight stops lose to fees and intra-slot run-ups, while coins with
 // real reserve >= 10 SOL, >= 40 trades, positive 200-slot momentum and buy volume over the last 200 trades
 // > 1.5x sell volume continue often enough that TP +15% / SL -15% is positive
-// (dev grade +0.53 SOL, 98 round trips, guardrails met).
+// (dev grade +0.53 SOL, 98 round trips, guardrails met; sized at 0.9% of
+// real reserve because 0.99% paid too much price impact and 0.7% left PnL).
 // hello -> batch -> orders; terms: hello, batch, orders, slot.
 import { runBot, LAMPORTS_PER_SOL } from './vendor/makefun-bot.ts';
 
